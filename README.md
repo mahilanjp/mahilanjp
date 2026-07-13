@@ -1,5 +1,5 @@
 
-<h1 align="center">**👋 Hi, I'm MahilanJP**</h1>
+<h1 align="center">👋 Hi, I'm MahilanJP</h1>
 
 <h3 align="center">💻 Full-Stack Developer | ✈️ Travel Enthusiast | Tech Enthusiast</h3>
 
@@ -44,9 +44,9 @@ Passionate about building modern web applications, exploring new technologies, a
 
 <a href="https://mahilanjayaprakash.com" target="_blank"> <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/> </a>
 
-<a href="https://instagram.com/your_instagram_username"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://instagram.com/m__ahilanjp" align="center"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 
-<a href="mailto:mahilan.jp@myyahoo.com">
+<a href="mailto:mahilan.jp@myyahoo.com" align="center">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
