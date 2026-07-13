@@ -22,7 +22,7 @@ Passionate about building modern web applications, exploring new technologies, a
 ## 💻 Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,java,express,mongodb,react,sass" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,java,express,mongodb,mysql,dbms,react,sass" />
 </p>
 
 ---
