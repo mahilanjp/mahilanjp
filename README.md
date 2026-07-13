@@ -1,7 +1,7 @@
 
 <h1 align="center">👋 Hi, I'm MahilanJP</h1>
 
-<h3 align="center">💻 Full-Stack Developer | ✈️ Travelx Enthusiast | Tech Enthusiast</h3>
+<h3 align="center">💻 Full-Stack Developer | ✈️ Travel Enthusiast | Tech Enthusiast</h3>
 
 <p align="center">
 Passionate about building modern web applications, exploring new technologies, and discovering new places.
