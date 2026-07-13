@@ -35,8 +35,7 @@ Passionate about building modern web applications, exploring new technologies, a
 
 ---
 
-## 
-<h2 align="center">🌐 Connect with Me</h2>
+## 🌐 Connect with Me
 <p align="center">
   <a href="https://github.com/mahilanjp" target="_blank>
     <img src="https://skillicons.dev/icons?i=github" height="50" />
