@@ -1,7 +1,6 @@
-
 <h1 align="center">👋 Hi, I'm MahilanJP</h1>
 
-<h3 align="center">💻 Full-Stack Developer | ✈️ Travel Enthusiast | Tech Enthusiast</h3>
+<h3 align="center">💻 Full-Stack Developer | ✈️ Travel Enthusiast | 🚀 Code Craftsman</h3>
 
 <p align="center">
 Passionate about building modern web applications, exploring new technologies, and discovering new places.
@@ -22,7 +21,7 @@ Passionate about building modern web applications, exploring new technologies, a
 ## 💻 Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,java,express,mongodb,mysql,dbms,react,sass" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,java,express,mongodb,mysql,react,sass" />
 </p>
 
 ---
