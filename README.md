@@ -37,18 +37,26 @@ Passionate about building modern web applications, exploring new technologies, a
 
 ## 🌐 Connect with Me
 
-<p>
-<a href="https://github.com/MahilanJP">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://mahilanjayaprakash.com" target="_blank"> <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/> </a>
-
-<a href="https://instagram.com/m__ahilanjp"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-
-<a href="mailto:mahilan.jp@myyahoo.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://github.com/mahilanjp" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" height="50" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://instagram.com/m__ahilanjp" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" height="50" />
+  </a>
+  &nbsp;&nbsp;
+   <a href="https://mahilanjayaprakash.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" height="35"/>
+  </a>
+  &nbsp;&nbsp;
+ <a href="https://dev.to/mahilanjp" target="_blank">
+    <img src="https://cdn.simpleicons.org/devdotto/ffffff" height="55" alt="Dev.to"/>
+  </a> 
+  &nbsp;&nbsp;
+  <a href="https://www.figma.com/mahilanjp" target="_blank">
+    <img src="https://cdn.simpleicons.org/figma/F24E1E" height="50" />
+  </a>
 </p>
 
 ---
