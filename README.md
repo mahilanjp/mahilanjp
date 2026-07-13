@@ -37,26 +37,25 @@ Passionate about building modern web applications, exploring new technologies, a
 
 ## 
 <h2 align="center">🌐 Connect with Me</h2>
-
 <p align="center">
-  <a href="https://github.com/mahilanjp">
-    <img src="https://skillicons.dev/icons?i=github" />
+  <a href="https://github.com/mahilanjp" target="_blank>
+    <img src="https://skillicons.dev/icons?i=github" height="50" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://instagram.com/m__ahilanjp">
-    <img src="https://skillicons.dev/icons?i=instagram" />
+  <a href="https://instagram.com/m__ahilanjp" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" height="50" />
   </a>
   &nbsp;&nbsp;
-   <a href="https://mahilanjayaprakash.com/">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
+   <a href="https://mahilanjayaprakash.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" height="35"/>
   </a>
   &nbsp;&nbsp;
- <a href="https://dev.to/mahilanjp">
-    <img src="https://cdn.simpleicons.org/devdotto/ffffff" />
+ <a href="https://dev.to/mahilanjp" target="_blank">
+    <img src="https://cdn.simpleicons.org/devdotto/ffffff" height="55" alt="Dev.to"/>
   </a> 
   &nbsp;&nbsp;
-  <a href="https://www.figma.com/mahilanjp">
-    <img src="https://cdn.simpleicons.org/figma/F24E1E" />
+  <a href="https://www.figma.com/mahilanjp" target="_blank">
+    <img src="https://cdn.simpleicons.org/figma/F24E1E" height="50" />
   </a>
 </p>
 
