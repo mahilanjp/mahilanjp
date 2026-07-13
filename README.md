@@ -1,4 +1,5 @@
-# 👋 Hi, I'm MahilanJP
+
+<h1 align="center">**👋 Hi, I'm MahilanJP**</h1>
 
 <h3 align="center">💻 Full-Stack Developer | ✈️ Travel Enthusiast | Tech Enthusiast</h3>
 
@@ -21,7 +22,7 @@ Passionate about building modern web applications, exploring new technologies, a
 ## 💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,java,express,mongodb" />
+<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,java,express,mongodb,react,sass" />
 </p>
 
 ---
@@ -34,18 +35,9 @@ Passionate about building modern web applications, exploring new technologies, a
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MahilanJP&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahilanJP&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🌐 Connect with Me
 
-<p>
+<p align="center">
 <a href="https://github.com/MahilanJP">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
