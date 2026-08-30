@@ -1,6 +1,5 @@
 <h1 align="center">
-  <img src="profile-circle.png" width="70" height="70" alt="MahilanJP" style="vertical-align: middle;">
-  <span style="vertical-align: middle;">Hi, I'm MahilanJP</span>
+  <span style="vertical-align: middle;">👋 Hi, I'm MahilanJP</span>
 </h1>
 
 <h3 align="center">💻 Full-Stack Developer | ✈️ Travel Enthusiast | 🚀 Code Craftsman</h3>
