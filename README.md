@@ -1,6 +1,4 @@
-<h1 align="center"><p align="center">
-  <img src="profile.jpg" width="180" height="180" style="border-radius: 50%;" alt="MahilanJP">
-</p> Hi, I'm MahilanJP</h1>
+<h1 align="center"><img src="profile.jpg" width="70" height="70" style="border-radius: 50%;" alt="MahilanJP">Hi, I'm MahilanJP</h1>
 
 <h3 align="center">💻 Full-Stack Developer | ✈️ Travel Enthusiast | 🚀 Code Craftsman</h3>
 
